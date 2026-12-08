@@ -3,9 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Política de privacidad de H360 Design: datos locales, anuncios AdMob, foto de referencia y Foto bonita.">
+  <meta name="description" content="Política de privacidad de H360 Design: datos locales, anuncios AdMob, IA en el teléfono, importación de planos y firma de PDF.">
   <title>Política de privacidad — H360 Design</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .lang-switch { margin: 0 0 1.25rem; font-size: 0.95rem; color: var(--muted); }
+    .lang-switch a { margin-right: 1rem; }
+    #english { margin-top: 3.5rem; padding-top: 0.5rem; }
+    #english > h1 { margin-top: 1.5rem; }
+    .badge-lang { margin-bottom: 0.75rem; }
+  </style>
 </head>
 <body>
   <header>
@@ -20,91 +27,233 @@
     </div>
   </header>
   <main>
-    <h1>Política de privacidad</h1>
-    <p class="meta">
-      Aplicación: <strong>H360 Design</strong> (Android). Gratuita, financiada con anuncios.<br>
-      Paquete de la app publicada: <code>com.h360design.app</code><br>
-      Responsable del tratamiento: <strong>Jommy Alexander López Campos</strong> (persona natural), Constructora Home 360, Nicaragua<br>
-      Domicilio: Complejo Habitacional Modesto Espinal, placa 8C, N. 75 vrs. E., León, León, Nicaragua<br>
-      Correo de contacto: <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a><br>
-      Fecha de vigencia: <strong>4 de noviembre de 2026</strong> (America/Managua)
+    <p class="lang-switch" aria-label="Idioma">
+      <a href="#espanol">Español</a>
+      <a href="#english">English</a>
     </p>
 
-    <h2>1. Qué hace esta aplicación</h2>
-    <p>H360 Design ayuda a diseñar casas y planificar obra en el propio teléfono: plano 2D/3D, listas de materiales, herramientas de electricidad, unidades, construcción y estimaciones solares (valores orientativos en córdobas cuando aplique). <strong>No sustituye</strong> el criterio de un profesional ni una firma de ingeniero.</p>
+    <section id="espanol" lang="es">
+      <h1>Política de privacidad</h1>
+      <p class="meta">
+        Aplicación: <strong>H360 Design</strong> (Android). Gratuita, financiada con anuncios.<br>
+        Paquete de la app: <code>com.h360design.app</code><br>
+        Responsable del tratamiento: <strong>Jommy Alexander López Campos</strong> (persona natural), Constructora Home 360, Nicaragua<br>
+        Domicilio: Complejo Habitacional Modesto Espinal, placa 8C, N. 75 vrs. E., León, León, Nicaragua<br>
+        Correo de contacto: <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a><br>
+        Fecha de vigencia: <strong>8 de diciembre de 2026</strong> (America/Managua)
+      </p>
 
-    <h2>2. Resumen</h2>
-    <ul>
-      <li>El diseño de planos y las herramientas funcionan <strong>sin internet</strong>. La app no es 100 % offline: usa internet para anuncios y, si algún día se activa, para la cuenta opcional.</li>
-      <li>Obras, planos, listas, ajustes, favoritos y recientes se guardan <strong>solo en este teléfono</strong>.</li>
-      <li>La app <strong>muestra anuncios de Google AdMob</strong>: un anuncio intersticial antes del timelapse y un anuncio con recompensa <strong>voluntario</strong> en Ajustes → Acerca de → Apoyar H360. Sin analítica propia.</li>
-      <li>Permisos: el manifiesto de la app declara <strong>INTERNET</strong> y <strong>estado de red</strong> (para los anuncios). <strong>No</strong> declara cámara, ubicación, contactos, micrófono ni almacenamiento amplio. Las fotos y los respaldos se eligen con los selectores del sistema.</li>
-      <li>Foto de referencia del plano 2D (opcional): puedes tomar una foto con la <strong>app de cámara del sistema</strong> o elegirla con el <strong>selector de fotos del sistema</strong> (Photo Picker). H360 solo recibe la imagen que eliges y la usa como fondo de referencia del plano 2D. La imagen se procesa y guarda <strong>solo en tu dispositivo</strong>, <strong>no se sube</strong> a ningún servidor y no se incluye en los respaldos. Puedes quitarla desde el plano; también se borra al borrar los datos de la app.</li>
-      <li>«Foto bonita» (opcional): genera en el teléfono una imagen de alta calidad de la vista 3D de la casa. La imagen se crea <strong>solo en el dispositivo</strong> y <strong>solo se comparte</strong> si tú lo eliges (por ejemplo, con la hoja de compartir del sistema hacia WhatsApp u otra app). No se sube a servidores de H360 Design.</li>
-      <li>La versión de tienda <strong>no incluye</strong> ayuda con internet (xAI) ni conexión entre dispositivos (STUN/p2p).</li>
-      <li>Se usa internet para anuncios AdMob (§6) y, si en el futuro se activa, para una cuenta opcional con Firebase Authentication (§7, hoy inactiva). Ninguno bloquea el uso de planos sin conexión.</li>
-    </ul>
+      <h2>1. Qué hace esta aplicación</h2>
+      <p>H360 Design ayuda a diseñar casas y planificar obra en el propio teléfono: plano 2D, mundo abierto, listas de materiales, herramientas de electricidad, unidades, construcción y estimaciones solares. Permite importar planos (PDF, DXF, DWG, imágenes o SVG), reconocer muros y habitaciones en el dispositivo, exportar planos y, si lo eliges, firmar un PDF con tu certificado profesional. <strong>No sustituye</strong> el criterio de un profesional ni una firma de ingeniero.</p>
 
-    <h2>3. Datos que se quedan en el teléfono</h2>
-    <p>Se guardan en el almacenamiento interno de la aplicación (WebView / almacenamiento de la app), entre otros:</p>
-    <ul>
-      <li>ajustes y preferencias (incl. contraste, calidad 3D);</li>
-      <li>obras, plano, objetos, materiales y cotizaciones locales que escribas (p. ej. proveedor y fecha);</li>
-      <li>proyectos solares y zona elegida;</li>
-      <li>favoritos y herramientas recientes;</li>
-      <li>la foto de referencia del plano 2D (si la eliges), en el almacenamiento local de la app;</li>
-      <li>archivos temporales de «compartir/exportar» en la caché de la app (se limpian con el tiempo).</li>
-    </ul>
-    <p>La copia de seguridad automática de Android para esta app está desactivada (<code>allowBackup="false"</code>). Si desinstalas o borras los datos de la app, <strong>se pierden</strong> y no podemos recuperarlos (no hay nube de H360 Design para esas obras).</p>
-    <p>Los números que introduces en calculadoras <strong>no se envían</strong> a un servidor.</p>
-    <p>Si escribes nombres o datos de clientes/proveedores en tus obras, esos datos los controlas tú en tu dispositivo; H360 Design no los transmite. Eres responsable de cómo los usas.</p>
+      <h2>2. Resumen</h2>
+      <ul>
+        <li>El diseño de planos y las herramientas funcionan <strong>sin internet</strong>. La app no es 100&nbsp;% offline: usa internet para anuncios y el formulario de consentimiento de Google, para una descarga opcional del modelo de IA y, cuando instalas desde Google Play, para que Google Play descargue solo, poco después de instalar, los muebles y árboles 3D realistas (si todavía no llegaron, la app dibuja formas simples).</li>
+        <li>Obras, planos, listas, ajustes, favoritos, archivos importados y certificados se quedan <strong>solo en este teléfono</strong> (el certificado ni siquiera se guarda; ver §5).</li>
+        <li>La app <strong>muestra anuncios de Google AdMob</strong>: un anuncio intersticial antes del timelapse y un anuncio con recompensa <strong>voluntario</strong> en Ajustes. Sin analítica propia de H360 Design ni informes de fallos propios (no usamos Firebase Analytics ni Crashlytics).</li>
+        <li>Permisos: la app declara <strong>INTERNET</strong> y <strong>estado de red</strong>. En el manifiesto final de la app instalada, el SDK de anuncios de Google y otras librerías de Google añaden el permiso del identificador de publicidad (<code>AD_ID</code>) y otros permisos técnicos (<code>ACCESS_ADSERVICES_*</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>). La app <strong>no</strong> pide cámara, ubicación, contactos, micrófono ni almacenamiento amplio. Las fotos, planos y respaldos se eligen con los selectores del sistema.</li>
+        <li>La inteligencia artificial del asistente (opcional) corre <strong>en el teléfono</strong>. Tus frases y tus planos no se envían a un servidor de IA.</li>
+        <li>La versión de tienda <strong>no incluye</strong> ayuda con internet (xAI) ni conexión entre dispositivos (STUN/p2p). No hay cuentas ni pagos: el código de inicio de sesión (Firebase Authentication) está apagado en esta versión.</li>
+      </ul>
 
-    <h2>4. Clima / sol para la planta solar</h2>
-    <p>Los datos de irradianción por zona salen de una <strong>tabla NASA POWER embebida</strong> en la app (NASA Langley Research Center POWER Project, licencia <strong>CC BY 4.0</strong>). Buscar una zona o elegir la más cercana <strong>no envía</strong> datos a internet. Solo se guarda en el teléfono la zona elegida.</p>
+      <h2>3. Datos que se quedan en el teléfono</h2>
+      <p>Se guardan en el almacenamiento interno de la aplicación (WebView / almacenamiento de la app), entre otros:</p>
+      <ul>
+        <li>ajustes y preferencias (incl. contraste, calidad 3D y si activas el modelo de IA local);</li>
+        <li>obras, plano, objetos, materiales y cotizaciones locales que escribas (p. ej. proveedor y fecha);</li>
+        <li>proyectos solares y zona elegida;</li>
+        <li>favoritos y herramientas recientes;</li>
+        <li>la foto de referencia del plano 2D (si la eliges);</li>
+        <li>planos importados o copias de trabajo derivadas de un PDF, DXF, DWG o foto, una vez que los abres en la app;</li>
+        <li>el modelo de IA local (unos 409&nbsp;MB), si decides descargarlo;</li>
+        <li>archivos temporales de «compartir/exportar» en la caché de la app (se limpian con el tiempo).</li>
+      </ul>
+      <p>La copia de seguridad automática de Android para esta app está desactivada (<code>allowBackup="false"</code>). Si desinstalas o borras los datos de la app, <strong>se pierden</strong> y no podemos recuperarlos (no hay nube de H360 Design para esas obras).</p>
+      <p>Los números que introduces en calculadoras <strong>no se envían</strong> a un servidor.</p>
+      <p>Si escribes nombres o datos de clientes o proveedores en tus obras, esos datos los controlas tú en tu dispositivo; H360 Design no los transmite. Eres responsable de cómo los usas.</p>
 
-    <h2>5. Compartir y archivos</h2>
-    <p>Si pulsas Compartir o Guardar, el contenido se entrega a la aplicación que <strong>tú</strong> elijas (mensajería, archivos, etc.) mediante el sistema Android. Nosotros no enviamos ese archivo a nuestros servidores.</p>
-    <p>La opción «Foto» del 3D guarda una imagen del render de la vista. «Foto bonita» genera la imagen en el teléfono y abre la hoja de compartir solo si tú la usas.</p>
-    <p>La importación de respaldos JSON usa el selector de documentos del sistema; el contenido se valida en la app.</p>
+      <h2>4. Importación de planos, fotos y lectura de texto (OCR)</h2>
+      <p>Puedes abrir un PDF, un DXF, un DWG, una imagen o un SVG de un plano con el selector de documentos o de fotos del sistema. El archivo se lee y se interpreta <strong>solo en el teléfono</strong> (incluido el reconocimiento de muros, habitaciones y el texto impreso o escaneado con Tesseract, cuyo diccionario de español va dentro de la app). <strong>No se sube</strong> a servidores de H360 Design ni a un servicio de OCR en la nube.</p>
+      <p>Foto de referencia del plano 2D (opcional): puedes tomar una foto con la <strong>app de cámara del sistema</strong> o elegirla con el <strong>selector de fotos del sistema</strong>. H360 solo recibe la imagen que eliges. Se procesa y guarda <strong>solo en tu dispositivo</strong>, no se sube y no se incluye en los respaldos. Puedes quitarla desde el plano; también se borra al borrar los datos de la app.</p>
+      <p>«Foto bonita» (opcional) genera en el teléfono una imagen de la vista 3D de la casa. No es una imagen creada por un modelo generativo en la nube. Solo se comparte si tú usas la hoja de compartir del sistema.</p>
 
-    <h2>6. Publicidad (Google AdMob) y consentimiento (UMP)</h2>
-    <ul>
-      <li><strong>Proveedor:</strong> Google LLC (AdMob). Google actúa según sus propias políticas: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer" target="_blank">policies.google.com/technologies/partner-sites</a>.</li>
-      <li><strong>Datos que puede recoger el SDK de Google:</strong> identificador de publicidad de Android, dirección IP, datos del dispositivo (modelo, sistema, idioma), interacciones con el anuncio y diagnóstico/fallos del SDK. H360 Design <strong>no</strong> envía tus obras, planos ni cálculos a AdMob.</li>
-      <li><strong>Formatos:</strong> intersticial (antes del timelapse, no durante) y con recompensa opcional (60 min de uso sin intersticial). Ver anuncios nunca es obligatorio para usar funciones.</li>
-      <li><strong>Consentimiento:</strong> se usa el <strong>User Messaging Platform (UMP)</strong> de Google para pedir y guardar el consentimiento cuando la ley lo exija (p. ej. EEE/Reino Unido) y para permitir cambiarlo después desde Ajustes. <strong>Sin consentimiento no se cargan anuncios personalizados</strong>; solo, cuando proceda, anuncios no personalizados/limitados.</li>
-      <li>Puedes restablecer o desactivar el ID de publicidad en Ajustes de Android.</li>
-    </ul>
+      <h2>5. Firma de PDF con certificado profesional</h2>
+      <p>Si eliges firmar un juego de planos, la app usa el certificado que tú seleccionas (archivo <code>.p12</code> o <code>.pfx</code>) y la contraseña que escribes en ese momento. La firma se calcula <strong>en el teléfono, sin internet</strong>. El certificado y su clave privada <strong>no se guardan</strong> en la app: solo viven en la memoria mientras se firma. Nosotros no recibimos ni almacenamos tu certificado, tu contraseña ni el PDF firmado. El archivo firmado queda donde tú lo guardes o lo compartas.</p>
 
-    <h2>7. Cuenta opcional futura (Firebase Authentication)</h2>
-    <p>En la versión actual la app <strong>no ofrece cuenta</strong> ni hace llamadas a Firebase. Si en una versión futura se activa una cuenta opcional y el usuario decide crear una cuenta o entrar:</p>
-    <ul>
-      <li>Correo y contraseña se envían por HTTPS a <strong>Firebase Authentication</strong> (Google) para autenticar.</li>
-      <li>La sesión se mantiene en memoria mientras la app está abierta; no se incluyen contraseñas ni tokens en respaldos locales.</li>
-      <li>Iniciar sesión <strong>no</strong> sube obras ni planos a la nube.</li>
-      <li>Sin cuenta o sin red, las obras locales siguen funcionando.</li>
-      <li>Derechos: acceso, rectificación y supresión mediante el correo de contacto.</li>
-    </ul>
-    <p><strong>Transferencia internacional:</strong> el correo y el identificador de cuenta los trata Google fuera de Nicaragua. Si usas la cuenta, prestas consentimiento informado conforme a la Ley N°. 787.</p>
+      <h2>6. Asistente con inteligencia artificial local</h2>
+      <p>El asistente básico funciona completo sin un modelo de IA. Si lo deseas, puedes activar un modelo experimental (Qwen3, unos 409&nbsp;MB) que se ejecuta en el teléfono con un motor local (llama.cpp). Viene apagado; se recomienda un teléfono con 6&nbsp;GB de RAM o más.</p>
+      <ul>
+        <li><strong>Uso:</strong> las frases que escribes al asistente, el contexto del plano y las respuestas se procesan <strong>solo en el dispositivo</strong>. No se envían a un servidor de inteligencia artificial de H360 Design ni de un tercero.</li>
+        <li><strong>Descarga opcional del modelo:</strong> la primera vez, si pulsas descargar, el archivo se obtiene por HTTPS desde Hugging Face (un repositorio público de modelos). Esa descarga puede hacer visible tu dirección IP y datos técnicos de la conexión a Hugging Face o a su red de distribución. No enviamos tus planos, tus frases ni identificadores de la app en esa descarga. La app comprueba la integridad del archivo con SHA-256. Puedes cancelarla, usarla por Wi‑Fi o borrar el modelo después.</li>
+        <li><strong>Reportar una respuesta:</strong> si una respuesta del modelo local te parece ofensiva, inadecuada o incorrecta, escríbenos a <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a> indicando la versión de la app y, si quieres, un recorte de la respuesta (sin datos de clientes). La app tiene un botón dentro de la app («Reportar respuesta de la IA»). El reporte se guarda en este teléfono, aunque no haya internet, y no incluye tu plano ni datos de clientes. Solo si tú lo envías por correo lo recibimos.</li>
+      </ul>
 
-    <h2>8. Cookies</h2>
-    <p>En la aplicación Android <strong>no</strong> usamos cookies de analítica. El SDK de AdMob usa el ID de publicidad y almacenamiento propio de Google (§6). El almacenamiento local (localStorage del WebView) sirve para guardar tus obras y ajustes, no para rastrearte entre sitios.</p>
-    <p>Este sitio web estático solo publica documentos legales; si visitas otro sitio de H360 Design, esa página puede tener su propio aviso.</p>
+      <h2>7. Clima / sol para la planta solar</h2>
+      <p>Los datos de irradianción por zona salen de una <strong>tabla NASA POWER embebida</strong> en la app (NASA Langley Research Center POWER Project, licencia <strong>CC BY 4.0</strong>). Buscar una zona o elegir la más cercana <strong>no envía</strong> datos a internet. Solo se guarda en el teléfono la zona elegida.</p>
 
-    <h2>9. Niños</h2>
-    <p>La app está pensada para técnicos y público adulto interesado en construcción. No está dirigida a menores de 13 años.</p>
+      <h2>8. Compartir y archivos</h2>
+      <p>Si pulsas Compartir o Guardar, el contenido se entrega a la aplicación que <strong>tú</strong> elijas (mensajería, archivos, etc.) mediante el sistema Android. Nosotros no enviamos ese archivo a nuestros servidores.</p>
+      <p>La importación de respaldos JSON usa el selector de documentos del sistema; el contenido se valida en la app.</p>
+      <p><strong>Modelos 3D y Google Play:</strong> cuando instalas desde Google Play, los muebles y árboles 3D realistas se descargan solos desde Google Play poco después de instalar (Play Asset Delivery, tipo «fast-follow»). Esa descarga la hace Google Play, y H360 Design no recibe datos por ella. Mientras llegan, la app dibuja formas simples. Si instalas la app por otro medio, los modelos ya vienen dentro.</p>
 
-    <h2>10. Cambios</h2>
-    <p>Si cambia el tratamiento de datos, actualizaremos esta página y su fecha. El aviso seguirá disponible en la app (Ajustes / Privacidad) y en la URL publicada para Google Play.</p>
+      <h2>9. Publicidad (Google AdMob) y consentimiento (UMP)</h2>
+      <ul>
+        <li><strong>Proveedor:</strong> Google LLC (AdMob). Google actúa según sus propias políticas: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer" target="_blank">policies.google.com/technologies/partner-sites</a>.</li>
+        <li><strong>Datos que puede recoger el SDK de Google:</strong> identificador de publicidad de Android, identificador del conjunto de apps (App Set ID), otros identificadores de cuentas del dispositivo si aplica, dirección IP (con la que se puede estimar una ubicación aproximada), datos del dispositivo (modelo, sistema, idioma), interacciones (por ejemplo, apertura de la app, toques y visualización de anuncios) y diagnóstico o fallos del SDK. H360 Design <strong>no</strong> envía tus obras, planos, certificados ni cálculos a AdMob. La app <strong>no</strong> pide el permiso de ubicación; no se usa la ubicación precisa ni la aproximada del GPS.</li>
+        <li><strong>Formatos:</strong> intersticial (antes del timelapse, no durante; como máximo uno cada 12 minutos de uso) y con recompensa opcional en Ajustes (tras verlo no se muestra intersticial durante 60 minutos de uso). Ver anuncios nunca es obligatorio para usar las funciones de diseño.</li>
+        <li><strong>Consentimiento:</strong> se usa el <strong>User Messaging Platform (UMP)</strong> de Google para pedir y guardar el consentimiento cuando la ley lo exija (p. ej. EEE/Reino Unido) y para permitir cambiarlo después desde Ajustes. <strong>Sin consentimiento no se cargan anuncios personalizados</strong>; solo, cuando proceda, anuncios no personalizados o limitados.</li>
+        <li>Puedes restablecer o desactivar el ID de publicidad en Ajustes de Android.</li>
+      </ul>
 
-    <h2>11. Contacto y derechos (Ley 787)</h2>
-    <p>Puedes ejercer derechos de acceso, rectificación, cancelación u otros reconocidos por la Ley de Protección de Datos Personales (Ley N°. 787) de Nicaragua respecto de los datos que <strong>nosotros</strong> tratemos (p. ej. la cuenta opcional). Para datos de anuncios, Google es responsable de su tratamiento; gestiona tu consentimiento en la app (UMP) o en tu cuenta de Google.</p>
-    <ul>
-      <li>Correo: <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a></li>
-      <li>Responsable: Jommy Alexander López Campos</li>
-      <li>Domicilio: Complejo Habitacional Modesto Espinal, placa 8C, N. 75 vrs. E., León, León, Nicaragua</li>
-    </ul>
-    <p>Los datos que solo existen en tu teléfono se eliminan borrando los datos de la app o desinstalándola.</p>
+      <h2>10. Cuentas, pagos y precios</h2>
+      <p>En la versión actual la app <strong>no ofrece cuenta</strong>, <strong>no tiene pagos dentro de la app</strong> y no hace llamadas a Firebase. Las cotizaciones solo usan los precios y el tipo de cambio que tú escribes; la app no consulta precios ni tipos de cambio en internet. Si en una versión futura se activa una cuenta opcional y decides crear una cuenta o entrar:</p>
+      <ul>
+        <li>El correo y la contraseña se envían por HTTPS a Firebase Authentication (Google) para autenticar.</li>
+        <li>La sesión se mantiene en memoria mientras la app está abierta; no se incluyen contraseñas ni tokens en respaldos locales.</li>
+        <li>Iniciar sesión no sube obras ni planos a la nube.</li>
+        <li>Sin cuenta o sin red, las obras locales siguen funcionando.</li>
+        <li>Derechos: acceso, rectificación y supresión mediante el correo de contacto.</li>
+      </ul>
+      <p>Transferencia internacional: el correo y el identificador de cuenta los trataría Google fuera de Nicaragua. Si usas la cuenta, prestas consentimiento informado conforme a la Ley N°. 787. Antes de activarla actualizaremos esta política y el formulario de seguridad de datos de Google Play.</p>
+
+      <h2>11. Cookies</h2>
+      <p>En la aplicación Android <strong>no</strong> usamos cookies de analítica. El SDK de AdMob usa el ID de publicidad y almacenamiento propio de Google (§9). El almacenamiento local (localStorage del WebView) sirve para guardar tus obras y ajustes, no para rastrearte entre sitios.</p>
+      <p>Este sitio web estático solo publica documentos legales; no usa cookies de analítica ni de publicidad.</p>
+
+      <h2>12. Niños</h2>
+      <p>La app está pensada para técnicos y público adulto interesado en construcción. <strong>No está dirigida a menores de 13 años</strong> ni se ofrece como una app para niños. Los anuncios se muestran en ese contexto.</p>
+
+      <h2>13. Cómo se eliminan los datos</h2>
+      <ul>
+        <li><strong>En el teléfono:</strong> borra los datos de la app en Ajustes de Android o desinstálala. También puedes quitar una foto de referencia, borrar una obra o eliminar el modelo de IA desde la propia app.</li>
+        <li><strong>Anuncios:</strong> restablece o desactiva el identificador de publicidad en Android y, si aplica, cambia el consentimiento en Ajustes → Opciones de privacidad. Google trata esos datos según sus políticas.</li>
+        <li><strong>Lo que nos escribas por correo</strong> (dudas, reportes de la IA u otras solicitudes): puedes pedir su supresión en <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a>. Atenderemos las solicitudes conforme a la Ley N°. 787.</li>
+      </ul>
+      <p>No podemos borrar lo que solo existe en tu teléfono: no tenemos una copia en la nube.</p>
+
+      <h2>14. Cambios</h2>
+      <p>Si cambia el tratamiento de datos, actualizaremos esta página y su fecha. El aviso seguirá disponible en la app (Ajustes / Privacidad) y en la URL publicada para Google Play.</p>
+
+      <h2>15. Contacto y derechos (Ley 787)</h2>
+      <p>Puedes ejercer derechos de acceso, rectificación, cancelación u otros reconocidos por la Ley de Protección de Datos Personales (Ley N°. 787) de Nicaragua respecto de los datos que <strong>nosotros</strong> tratemos (por ejemplo, un correo que nos envíes o, si algún día se activa, la cuenta opcional). Para datos de anuncios, Google es responsable de su tratamiento; gestiona tu consentimiento en la app (UMP) o en tu cuenta de Google.</p>
+      <ul>
+        <li>Correo: <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a></li>
+        <li>Responsable: Jommy Alexander López Campos</li>
+        <li>Domicilio: Complejo Habitacional Modesto Espinal, placa 8C, N. 75 vrs. E., León, León, Nicaragua</li>
+      </ul>
+    </section>
+
+    <section id="english" lang="en">
+      <p class="badge badge-lang">English version</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Application: <strong>H360 Design</strong> (Android). Free, supported by ads.<br>
+        App package: <code>com.h360design.app</code><br>
+        Data controller: <strong>Jommy Alexander López Campos</strong> (natural person), Constructora Home 360, Nicaragua<br>
+        Address: Complejo Habitacional Modesto Espinal, placa 8C, N. 75 vrs. E., León, León, Nicaragua<br>
+        Contact email: <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a><br>
+        Effective date: <strong>8 December 2026</strong> (America/Managua)
+      </p>
+
+      <h2>1. What this app does</h2>
+      <p>H360 Design helps you design houses and plan construction work on your phone: 2D plans, an open-world view, material lists, electrical tools, unit conversions, construction tools and solar estimates. You can import drawings (PDF, DXF, DWG, images or SVG), detect walls and rooms on the device, export drawings and, if you choose, sign a PDF with your professional certificate. It <strong>does not replace</strong> a professional’s judgment or an engineer’s stamp.</p>
+
+      <h2>2. Summary</h2>
+      <ul>
+        <li>Plan design and tools work <strong>without the internet</strong>. The app is not 100% offline: it uses the internet for ads and Google’s consent form, for an optional on-device AI model download, and, when you install from Google Play, for Google Play to download the realistic 3D furniture and trees automatically shortly after installation (until they arrive, the app draws simple shapes).</li>
+        <li>Projects, plans, lists, settings, favourites, imported files and certificates stay <strong>only on this phone</strong> (the certificate is not stored at all; see §5).</li>
+        <li>The app <strong>shows Google AdMob ads</strong>: an interstitial before the timelapse and an optional rewarded ad in Settings. H360 Design has no analytics or crash-reporting product of its own (no Firebase Analytics or Crashlytics).</li>
+        <li>Permissions: the app declares <strong>INTERNET</strong> and <strong>network state</strong>. In the final manifest of the installed app, the Google ads SDK and other Google libraries add the advertising ID permission (<code>AD_ID</code>) and other technical permissions (<code>ACCESS_ADSERVICES_*</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>). The app does <strong>not</strong> request camera, location, contacts, microphone or broad storage access. Photos, drawings and backups are chosen with the system pickers.</li>
+        <li>The optional assistant AI runs <strong>on the phone</strong>. Your prompts and plans are not sent to an AI server.</li>
+        <li>The store build <strong>does not include</strong> online help (xAI) or device-to-device connections (STUN/p2p). There are no accounts and no payments: the sign-in code (Firebase Authentication) is off in this version.</li>
+      </ul>
+
+      <h2>3. Data that stays on the phone</h2>
+      <p>The following is stored in the app’s internal storage (WebView / app storage), among other items:</p>
+      <ul>
+        <li>settings and preferences (including contrast, 3D quality and whether you enable the on-device AI model);</li>
+        <li>projects, the plan, objects, materials and any local quotes you type (for example a supplier and a date);</li>
+        <li>solar projects and the zone you choose;</li>
+        <li>favourites and recent tools;</li>
+        <li>the 2D plan reference photo, if you add one;</li>
+        <li>imported drawings or working copies derived from a PDF, DXF, DWG or photo once you open them in the app;</li>
+        <li>the on-device AI model (about 409&nbsp;MB), if you choose to download it;</li>
+        <li>temporary “share/export” files in the app cache (cleared over time).</li>
+      </ul>
+      <p>Android Auto Backup is turned off for this app (<code>allowBackup="false"</code>). If you uninstall the app or clear its data, that information is <strong>lost</strong> and we cannot restore it (H360 Design has no cloud copy of your projects).</p>
+      <p>Numbers you enter in calculators are <strong>not sent</strong> to a server.</p>
+      <p>If you type client or supplier names in your projects, you control that data on your device; H360 Design does not transmit it. You are responsible for how you use it.</p>
+
+      <h2>4. Importing drawings, photos and on-device text recognition (OCR)</h2>
+      <p>You can open a PDF, DXF, DWG, an image or an SVG of a drawing with the system document or photo picker. The file is read and interpreted <strong>only on the phone</strong> (including detection of walls and rooms, and printed or scanned text with Tesseract, whose Spanish language data is bundled in the app). It is <strong>not uploaded</strong> to H360 Design servers or to a cloud OCR service.</p>
+      <p>Optional 2D reference photo: you can take a photo with the <strong>system camera app</strong> or choose one with the <strong>system photo picker</strong>. H360 only receives the image you choose. It is processed and stored <strong>only on your device</strong>, is not uploaded and is not included in backups. You can remove it from the plan; it is also deleted when you clear the app’s data.</p>
+      <p>Optional “Foto bonita” creates a high-quality image of the house’s 3D view on the phone. It is not an image generated by a cloud generative model. It is shared only if you use the system share sheet.</p>
+
+      <h2>5. Signing a PDF with a professional certificate</h2>
+      <p>If you choose to sign a set of drawings, the app uses the certificate you select (a <code>.p12</code> or <code>.pfx</code> file) and the password you type at that moment. The signature is computed <strong>on the phone, without the internet</strong>. The certificate and its private key are <strong>not stored</strong> in the app: they live in memory only while signing. We do not receive or store your certificate, password or the signed PDF. The signed file remains wherever you save or share it.</p>
+
+      <h2>6. On-device AI assistant</h2>
+      <p>The basic assistant works fully without an AI model. If you wish, you can enable an experimental model (Qwen3, about 409&nbsp;MB) that runs on the phone with a local engine (llama.cpp). It is off by default; a phone with 6&nbsp;GB of RAM or more is recommended.</p>
+      <ul>
+        <li><strong>Use:</strong> the phrases you type, plan context and the replies are processed <strong>only on the device</strong>. They are not sent to an H360 Design or third-party AI server.</li>
+        <li><strong>Optional model download:</strong> the first time, if you tap download, the file is fetched over HTTPS from Hugging Face (a public model repository). That download may make your IP address and technical connection data visible to Hugging Face or its content-delivery network. We do not send your plans, prompts or app identifiers in that download. The app checks the file’s integrity with SHA-256. You can cancel it, use Wi‑Fi or delete the model later.</li>
+        <li><strong>Reporting a reply:</strong> if an on-device model reply seems offensive, inappropriate or wrong, write to <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a> with the app version and, if you wish, an excerpt of the reply (without client data). The app has an in-app button (“Report AI reply”). The report is saved on this phone, even without the internet, and does not include your plan or client data. We only receive it if you choose to send it by email.</li>
+      </ul>
+
+      <h2>7. Weather / sun data for the solar tool</h2>
+      <p>Irradiance figures by zone come from a <strong>NASA POWER table bundled</strong> in the app (NASA Langley Research Center POWER Project, licence <strong>CC BY 4.0</strong>). Searching for or choosing a nearby zone <strong>does not send</strong> data to the internet. Only the zone you select is stored on the phone.</p>
+
+      <h2>8. Sharing and files</h2>
+      <p>If you tap Share or Save, the content is handed to the app <strong>you</strong> choose (messaging, Files, and so on) through the Android system. We do not send that file to our servers.</p>
+      <p>JSON backup import uses the system document picker; the contents are validated in the app.</p>
+      <p><strong>3D models and Google Play:</strong> when you install from Google Play, the realistic 3D furniture and trees are downloaded automatically from Google Play shortly after installation (Play Asset Delivery, “fast-follow”). Google Play performs that download, and H360 Design receives no data from it. Until they arrive, the app draws simple shapes. If you install the app by other means, the models are already included.</p>
+
+      <h2>9. Advertising (Google AdMob) and consent (UMP)</h2>
+      <ul>
+        <li><strong>Provider:</strong> Google LLC (AdMob). Google acts under its own policies: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer" target="_blank">policies.google.com/technologies/partner-sites</a>.</li>
+        <li><strong>Data the Google SDK may collect:</strong> the Android advertising ID, App Set ID, other device account identifiers if applicable, IP address (which may be used to estimate approximate location), device data (model, system, language), interactions (for example app launches, taps and ad views) and SDK diagnostics or crashes. H360 Design does <strong>not</strong> send your projects, plans, certificates or calculations to AdMob. The app does <strong>not</strong> request a location permission; precise location and GPS-based approximate location are not used.</li>
+        <li><strong>Formats:</strong> an interstitial (before the timelapse, not during it; at most one every 12 minutes of use) and an optional rewarded ad in Settings (after watching it, no interstitial is shown for 60 minutes of use). Watching ads is never required to use the design features.</li>
+        <li><strong>Consent:</strong> Google’s <strong>User Messaging Platform (UMP)</strong> is used to request and store consent where the law requires it (for example the EEA/UK) and to let you change it later in Settings. <strong>Without consent, personalised ads are not loaded</strong>; only non-personalised or limited ads are shown, where applicable.</li>
+        <li>You can reset or turn off the advertising ID in Android Settings.</li>
+      </ul>
+
+      <h2>10. Accounts, payments and prices</h2>
+      <p>In the current version the app <strong>does not offer an account</strong>, <strong>has no in-app payments</strong> and does not call Firebase. Quotes only use the prices and exchange rate you type; the app does not look up prices or exchange rates on the internet. If an optional account is enabled in a future version and you choose to create or sign in to an account:</p>
+      <ul>
+        <li>Your email and password would be sent over HTTPS to Firebase Authentication (Google) to sign you in.</li>
+        <li>The session is kept in memory while the app is open; passwords and tokens are not included in local backups.</li>
+        <li>Signing in does not upload projects or plans to the cloud.</li>
+        <li>Without an account or without a network, local projects still work.</li>
+        <li>Rights: access, rectification and erasure via the contact email.</li>
+      </ul>
+      <p>International transfer: Google would process the email and account identifier outside Nicaragua. If you use the account, you would give informed consent under Nicaraguan Law No. 787. We will update this policy and the Google Play Data safety form before turning that feature on.</p>
+
+      <h2>11. Cookies</h2>
+      <p>The Android app does <strong>not</strong> use analytics cookies. The AdMob SDK uses the advertising ID and Google’s own storage (§9). Local storage (the WebView’s localStorage) is used to save your projects and settings, not to track you across websites.</p>
+      <p>This static website only publishes legal documents; it does not use analytics or advertising cookies.</p>
+
+      <h2>12. Children</h2>
+      <p>The app is intended for technicians and adults interested in construction. It is <strong>not directed at children under 13</strong> and is not offered as a children’s app. Ads are shown in that context.</p>
+
+      <h2>13. How data is deleted</h2>
+      <ul>
+        <li><strong>On the phone:</strong> clear the app’s data in Android Settings or uninstall it. You can also remove a reference photo, delete a project or remove the AI model from inside the app.</li>
+        <li><strong>Ads:</strong> reset or turn off the advertising ID in Android and, where applicable, change consent in Settings → Privacy options. Google processes that data under its policies.</li>
+        <li><strong>Email you send us</strong> (questions, AI reports or other requests): you may ask us to delete it at <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a>. We will handle requests in line with Law No. 787.</li>
+      </ul>
+      <p>We cannot delete data that exists only on your phone: we have no cloud copy.</p>
+
+      <h2>14. Changes</h2>
+      <p>If our data practices change, we will update this page and its date. The notice will remain available in the app (Settings / Privacy) and at the URL published for Google Play.</p>
+
+      <h2>15. Contact and rights (Law 787)</h2>
+      <p>You may exercise rights of access, rectification, cancellation or others recognised by Nicaragua’s Personal Data Protection Law (Law No. 787) in respect of data that <strong>we</strong> process (for example an email you send us or, if it is ever enabled, the optional account). For advertising data, Google is the controller; manage your consent in the app (UMP) or in your Google account.</p>
+      <ul>
+        <li>Email: <a href="mailto:yalexanderl74negocio@gmail.com">yalexanderl74negocio@gmail.com</a></li>
+        <li>Controller: Jommy Alexander López Campos</li>
+        <li>Address: Complejo Habitacional Modesto Espinal, placa 8C, N. 75 vrs. E., León, León, Nicaragua</li>
+      </ul>
+    </section>
   </main>
   <footer>
     <div class="footer-inner">
